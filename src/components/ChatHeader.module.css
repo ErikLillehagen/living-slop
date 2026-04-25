@@ -1,0 +1,85 @@
+.headerSlab {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #2a1f0e;
+  border-bottom: 3px solid #6b4a1e;
+  padding: 0.6rem 1rem;
+  min-height: 52px;
+}
+
+.titleGlyph {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: #c8a84b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-shadow: 1px 1px 0 #000;
+  margin-right: auto;
+}
+
+.nickTag {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #7fc07f;
+  font-family: 'Courier New', monospace;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.statusDot.connected {
+  background: #4adf4a;
+  box-shadow: 0 0 6px #4adf4a88;
+}
+
+.statusDot.disconnected {
+  background: #df4a4a;
+  box-shadow: 0 0 6px #df4a4a88;
+}
+
+.reconnektBtn {
+  background: #3a0a0a;
+  border: 2px solid #8b1a1a;
+  color: #e06060;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.3rem 0.6rem;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.reconnektBtn:hover {
+  background: #5a1a1a;
+}
+
+.gearBtn {
+  background: transparent;
+  border: 2px solid #5a3e1a;
+  color: #7a6030;
+  font-size: 1rem;
+  padding: 0.25rem 0.4rem;
+  border-radius: 2px;
+  cursor: pointer;
+  line-height: 1;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.gearBtn:hover {
+  border-color: #c8a84b;
+  color: #c8a84b;
+}
+
+.disconnektMsg {
+  font-size: 0.8rem;
+  color: #e06060;
+  font-weight: 700;
+}

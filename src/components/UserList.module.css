@@ -1,0 +1,57 @@
+.sidebarSlab {
+  background: #1e1608;
+  border-left: 3px solid #4a3515;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #5a3e1a #150f05;
+  height: 100%;
+}
+
+.sidebarSlab::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebarSlab::-webkit-scrollbar-track {
+  background: #150f05;
+}
+
+.sidebarSlab::-webkit-scrollbar-thumb {
+  background: #5a3e1a;
+}
+
+.headerChunk {
+  font-size: 0.7rem;
+  font-weight: 900;
+  color: #6b4a1e;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.6rem 0.75rem 0.4rem;
+  border-bottom: 1px solid #3a2a0a;
+  user-select: none;
+}
+
+.orkList {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem 0;
+}
+
+.orkEntry {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #7a9060;
+  padding: 0.25rem 0.75rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.orkEntry.topOrk {
+  color: #7fc07f;
+}
+
+.orkEntry.topOrk::before {
+  content: '★ ';
+  font-size: 0.7rem;
+}

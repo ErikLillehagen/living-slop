@@ -1,0 +1,86 @@
+.scrollKlump {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  scrollbar-width: thin;
+  scrollbar-color: #5a3e1a #150f05;
+}
+
+.scrollKlump::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollKlump::-webkit-scrollbar-track {
+  background: #150f05;
+}
+
+.scrollKlump::-webkit-scrollbar-thumb {
+  background: #5a3e1a;
+  border-radius: 3px;
+}
+
+.chatRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.2rem 0.4rem;
+  border-radius: 2px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.chatRow.ownRow {
+  background: #1e2a0e;
+}
+
+.stampGlyph {
+  color: #4a3e20;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.nickGlyph {
+  font-weight: 700;
+  color: #7a9060;
+  flex-shrink: 0;
+}
+
+.nickGlyph.ownNick {
+  color: #7fc07f;
+}
+
+.msgTekst {
+  color: #d4c090;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.systemRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.15rem 0;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+}
+
+.systemStamp {
+  color: #3a3020;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.systemTekst {
+  color: #5a5030;
+  font-style: italic;
+}
+
+.bottomAnchor {
+  height: 1px;
+}

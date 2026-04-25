@@ -1,0 +1,140 @@
+.skullCave {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1209;
+}
+
+.waaghBox {
+  background: #2a1f0e;
+  border: 4px solid #6b4a1e;
+  border-radius: 4px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 0 0 2px #3d2d10, 8px 8px 0 #0d0a05;
+}
+
+.titleChunk {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #c8a84b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 0.25rem 0;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.subTekst {
+  font-size: 0.85rem;
+  color: #7a6030;
+  margin: 0 0 2rem 0;
+}
+
+.labelGlyph {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.labelGlyph label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #a07830;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.labelGlyph input {
+  background: #150f05;
+  border: 3px solid #5a3e1a;
+  color: #e8d4a0;
+  font-size: 1.1rem;
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  padding: 0.6rem 0.8rem;
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.labelGlyph input:focus {
+  border-color: #c8a84b;
+}
+
+.labelGlyph input::placeholder {
+  color: #4a3515;
+}
+
+.stompaBtn {
+  width: 100%;
+  background: #4a2e0a;
+  border: 3px solid #c8a84b;
+  color: #c8a84b;
+  font-size: 1rem;
+  font-weight: 900;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.7rem;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.stompaBtn:hover:not(:disabled) {
+  background: #6b4a1e;
+  transform: translateY(-2px);
+}
+
+.stompaBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.stompaBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.waitingGlyph {
+  margin-top: 1rem;
+  text-align: center;
+  color: #a07830;
+  font-size: 0.9rem;
+  font-weight: 700;
+  animation: blinkWaagh 1s step-end infinite;
+}
+
+@keyframes blinkWaagh {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.erroBadge {
+  margin-top: 0.75rem;
+  background: #3a0a0a;
+  border: 2px solid #8b1a1a;
+  color: #e06060;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.5rem 0.75rem;
+  border-radius: 2px;
+}
+
+.backBtn {
+  margin-top: 1rem;
+  background: transparent;
+  border: none;
+  color: #5a3e1a;
+  font-size: 0.8rem;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.backBtn:hover {
+  color: #a07830;
+}

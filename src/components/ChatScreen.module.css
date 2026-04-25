@@ -1,0 +1,17 @@
+.waaghRoom {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 1fr 200px;
+  grid-template-areas:
+    "header header"
+    "messages userlist"
+    "input input";
+  height: 100vh;
+  background: #1a1209;
+  overflow: hidden;
+}
+
+.headerZone { grid-area: header; }
+.messagesZone { grid-area: messages; overflow: hidden; display: flex; flex-direction: column; }
+.userlistZone { grid-area: userlist; overflow: hidden; }
+.inputZone { grid-area: input; }
